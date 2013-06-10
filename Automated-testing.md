@@ -25,11 +25,10 @@
 |        | Model vectors built correctly from transcript cliques |
 
 ### Loci
-| Status |                           Test                                  |
-|--------|-----------------------------------------------------------------|
-|        | `AgnLocus` objects infer coordinates correctly from added genes |
-|        | `AgnPairwiseCompareLocus` objects infer coordinates correctly from added genes |
-|        | `AgnPairwiseCompareLocus` objects correctly identify best transcript clique pairs |
+| Status |                             Test                                    |
+|--------|---------------------------------------------------------------------|
+|        | `AgnGeneLocus` objects infer coordinates correctly from added genes |
+|        | `AgnGeneLocus` objects correctly identify best transcript clique pairs |
 
 ### Filters
 | Status |            Test               |
